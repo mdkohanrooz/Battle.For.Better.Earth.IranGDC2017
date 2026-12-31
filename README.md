@@ -15,6 +15,4 @@ Tools used in this project:
   - Arvin Khojir (Modeling and Texturing)
   - Armin Khojir (UI and Character designer)
   - Moahmmad Farahi (Modeling and Texturing)
-  
-  You can read the full tutorial of making this game here (Persian):
-  https://vitringram.com/article/6
+
